@@ -1,0 +1,13 @@
+# MPI-Vina / AutoDock Vina configuration
+receptor = 6FS1_cleaned_w_lig_fix.pdbqt
+center_x = 10.34
+center_y = 1.46
+center_z = 27.64
+size_x = 22.08
+size_y = 20.41
+size_z = 22.42
+exhaustiveness = 8
+num_modes = 9
+energy_range = 5
+
+10.34 1.46 27.64
