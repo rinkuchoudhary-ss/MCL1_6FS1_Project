@@ -1,0 +1,6 @@
+rank,ligand_id,pose_name,pose_file,score,extracted_file
+1,LTS0023160,LTS0023160_entry_00313_conf_01,pose_01.sdf,6.847816,rank1_LTS0023160_pose_01.sdf
+2,LTS0047660,LTS0047660_entry_00115_conf_01,pose_01.sdf,6.815166,rank2_LTS0047660_pose_01.sdf
+3,LTS0081228,LTS0081228_entry_00234_conf_01,pose_02.sdf,6.794686,rank3_LTS0081228_pose_02.sdf
+4,LTS0219417,LTS0219417_entry_00139_conf_01,pose_01.sdf,6.766794,rank4_LTS0219417_pose_01.sdf
+5,LTS0176619,LTS0176619_entry_00041_conf_01,pose_01.sdf,6.751431,rank5_LTS0176619_pose_01.sdf

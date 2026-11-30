@@ -1,0 +1,27 @@
+{
+  "best_sample": {
+    "structure_confidence": 0.9500653147697449,
+    "ptm": 0.9756236672401428,
+    "iptm": 0.9681118130683899,
+    "ligand_iptm": 0.9681118130683899,
+    "protein_iptm": 0,
+    "complex_plddt": 0.9455536603927612,
+    "complex_iplddt": 0.9539288282394409,
+    "complex_pde": 0.33080965280532837,
+    "complex_ipde": 0.39205169677734375
+  },
+  "all_sample_results": [
+    {
+      "structure_confidence": 0.9500653147697449,
+      "ptm": 0.9756236672401428,
+      "iptm": 0.9681118130683899,
+      "ligand_iptm": 0.9681118130683899,
+      "protein_iptm": 0,
+      "complex_plddt": 0.9455536603927612,
+      "complex_iplddt": 0.9539288282394409,
+      "complex_pde": 0.33080965280532837,
+      "complex_ipde": 0.39205169677734375
+    }
+  ],
+  "binding_metrics": null
+}
